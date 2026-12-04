@@ -10,6 +10,8 @@
 3. У знайденому рядку з platform:Linux замініть a:b1,b:b0 на a:b0,b:b1 (і за потреби x:b3,y:b2 на x:b2,y:b3), не чіпаючи інші параметри та інші рядки файлу.
 4. Збережіть файл у кодуванні LF і перезапустіть порт.
 
+Або скористайтесь готовими файлами `control.txt` і `gamecontrollerdb.txt` з теки `Apps/PortMaster/PortMaster/Xbox_controller` помістивши їх в директорію `Apps/PortMaster/PortMaster`.
+
 ---
 
 ## Встановлення

@@ -22,3 +22,6 @@
 4. Збережіть файл у кодуванні LF і перезапустіть порт.
 
 Або скористайтесь готовими файлами `control.txt` і `gamecontrollerdb.txt` з теки `Apps/PortMaster/PortMaster/Xbox_control_backup` помістивши їх в директорію `Apps/PortMaster/PortMaster`.
+
+* **Бонус:**
+  * Додані виправлені `.sh` файли запуску для кількох ігор. 

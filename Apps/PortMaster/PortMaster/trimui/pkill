@@ -1,0 +1,50 @@
+#!/bin/sh
+
+signal="-TERM"
+match_full=0
+
+while [ "$#" -gt 0 ]; do
+    case "$1" in
+        -f)
+            match_full=1
+            ;;
+        -9|-KILL)
+            signal="-9"
+            ;;
+        --)
+            shift
+            break
+            ;;
+        -*)
+            ;;
+        *)
+            break
+            ;;
+    esac
+    shift
+done
+
+[ "$#" -gt 0 ] || exit 2
+pattern="$1"
+
+if command -v pgrep >/dev/null 2>&1; then
+    if [ "$match_full" -eq 1 ]; then
+        pids="$(pgrep -f "$pattern" 2>/dev/null)"
+    else
+        pids="$(pgrep "$pattern" 2>/dev/null)"
+    fi
+else
+    pids="$(pidof "$pattern" 2>/dev/null)"
+fi
+
+status=1
+for pid in $pids; do
+    [ "$pid" = "$$" ] && continue
+    [ "$pid" = "$PPID" ] && continue
+
+    if kill "$signal" "$pid" 2>/dev/null; then
+        status=0
+    fi
+done
+
+exit "$status"

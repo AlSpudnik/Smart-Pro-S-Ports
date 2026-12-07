@@ -1,0 +1,1139 @@
+{
+    "ags_3.6.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Adventure Game Studio 3.6",
+        "remote": {
+            "aarch64": {
+                "md5": "e8a38f0d93e37d7732c0fe63b6168e75",
+                "name": "Adventure Game Studio 3.6",
+                "size": 3088384,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/ags_3.6.squashfs"
+            },
+            "x86_64": {
+                "md5": "7f876a8734a12706d46773b8623cfcfe",
+                "name": "Adventure Game Studio 3.6",
+                "size": 1933312,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/ags_3.6.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "dotnet-3.1.32.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "DotNet 3.1.32",
+        "remote": {
+            "aarch64": {
+                "md5": "0ef0c08576aa566581d8e459d84b2cfe",
+                "name": "DotNet 3.1.32",
+                "size": 30453760,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-10-22_1343/dotnet-3.1.32.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "dotnet-6.0.36.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "DotNet 6.0.36",
+        "remote": {
+            "aarch64": {
+                "md5": "37dc4f2550339bfa138cc5ce3c516ec3",
+                "name": "DotNet 6.0.36",
+                "size": 28524544,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-11-24_1333/dotnet-6.0.36.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "dotnet-8.0.12.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "DotNet 8.0.12",
+        "remote": {
+            "aarch64": {
+                "md5": "9ec894aafc022ac97771e9828000464d",
+                "name": "DotNet 8.0.12",
+                "size": 29970432,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-05-12_1413/dotnet-8.0.12.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "dotnet-9.0.22.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "DotNet 9.0.22",
+        "remote": {
+            "aarch64": {
+                "md5": "fca7f06a2f507dc9fe8c762fa4036a7d",
+                "name": "DotNet 9.0.22",
+                "size": 31944704,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-11-22_1940/dotnet-9.0.22.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "frt_2.1.6.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot/FRT 2.1.6",
+        "remote": {
+            "aarch64": {
+                "md5": "4d0b51a4aeab28e8b0f565cf78616877",
+                "name": "Godot/FRT 2.1.6",
+                "size": 7180288,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-02-11_0846/frt_2.1.6.squashfs"
+            },
+            "armhf": {
+                "md5": "db20fc6e5280eac3e6a72891caf6ad0d",
+                "name": "Godot/FRT 2.1.6",
+                "size": 7368704,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-03-01_1113/frt_2.1.6.armhf.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "frt_3.0.6_v1.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot/FRT 3.0.6_v1",
+        "remote": {
+            "aarch64": {
+                "md5": "8b8862b2c3e797d011a244da08d13688",
+                "name": "Godot/FRT 3.0.6_v1",
+                "size": 8728576,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-02-11_0846/frt_3.0.6_v1.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "frt_3.1.2.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot/FRT 3.1.2",
+        "remote": {
+            "aarch64": {
+                "md5": "8ce551ab3f75129f58ff4ca846111c69",
+                "name": "Godot/FRT 3.1.2",
+                "size": 10158080,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-02-11_0846/frt_3.1.2.squashfs"
+            },
+            "armhf": {
+                "md5": "700d25393fb71030e2804fef221b8994",
+                "name": "Godot/FRT 3.1.2",
+                "size": 10199040,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-03-01_1113/frt_3.1.2.armhf.squashfs"
+            },
+            "x86_64": {
+                "md5": "da9d64d4c5a5e9163c2fc3a3974224db",
+                "name": "Godot/FRT 3.1.2",
+                "size": 12230656,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-09-20_1106/frt_3.1.2.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "frt_3.2.3.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot/FRT 3.2.3",
+        "remote": {
+            "aarch64": {
+                "md5": "23061be0e3358651d3dfb29c5a621899",
+                "name": "Godot/FRT 3.2.3",
+                "size": 10952704,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-02-11_0846/frt_3.2.3.squashfs"
+            },
+            "armhf": {
+                "md5": "6e700fe085da74ced91a429c7bb12d00",
+                "name": "Godot/FRT 3.2.3",
+                "size": 10956800,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-03-01_1113/frt_3.2.3.armhf.squashfs"
+            },
+            "x86_64": {
+                "md5": "3a9d600bc605ad38c75efd0e5934890d",
+                "name": "Godot/FRT 3.2.3",
+                "size": 12701696,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-09-20_1106/frt_3.2.3.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "frt_3.3.4.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot/FRT 3.3.4",
+        "remote": {
+            "aarch64": {
+                "md5": "98b382e4679abc55bf1fd61e38087eb6",
+                "name": "Godot/FRT 3.3.4",
+                "size": 11149312,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-02-11_0846/frt_3.3.4.squashfs"
+            },
+            "armhf": {
+                "md5": "72b718fc043df7ecdde0235cbe3c286e",
+                "name": "Godot/FRT 3.3.4",
+                "size": 11202560,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-03-01_1113/frt_3.3.4.armhf.squashfs"
+            },
+            "x86_64": {
+                "md5": "109082b4d553393bb99723587de6385b",
+                "name": "Godot/FRT 3.3.4",
+                "size": 12992512,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-09-20_1106/frt_3.3.4.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "frt_3.4.5.squashfs": {
+        "local": {
+            "arch": "aarch64",
+            "md5": "e44b15a1eb23ed2bb7b50c5889f7853f",
+            "status": "Verified"
+        },
+        "name": "Godot/FRT 3.4.5",
+        "remote": {
+            "aarch64": {
+                "md5": "e44b15a1eb23ed2bb7b50c5889f7853f",
+                "name": "Godot/FRT 3.4.5",
+                "size": 11677696,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-02-11_0846/frt_3.4.5.squashfs"
+            },
+            "armhf": {
+                "md5": "d71653b4253abefa2ea4f96ab30cabf7",
+                "name": "Godot/FRT 3.4.5",
+                "size": 11714560,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-03-01_1113/frt_3.4.5.armhf.squashfs"
+            },
+            "x86_64": {
+                "md5": "81f812c8f4fc71aed11101eaa6a55a10",
+                "name": "Godot/FRT 3.4.5",
+                "size": 13557760,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-09-20_1106/frt_3.4.5.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "frt_3.5.2.squashfs": {
+        "local": {
+            "arch": "aarch64",
+            "md5": "d98d82d86ae7630b8ef62da9705cbda8",
+            "status": "Verified"
+        },
+        "name": "Godot/FRT 3.5.2",
+        "remote": {
+            "aarch64": {
+                "md5": "d98d82d86ae7630b8ef62da9705cbda8",
+                "name": "Godot/FRT 3.5.2",
+                "size": 12775424,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-02-11_0846/frt_3.5.2.squashfs"
+            },
+            "armhf": {
+                "md5": "afbca31712765e107e5aa7b9593a7d31",
+                "name": "Godot/FRT 3.5.2",
+                "size": 12808192,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-03-01_1113/frt_3.5.2.armhf.squashfs"
+            },
+            "x86_64": {
+                "md5": "43b70f8f18633b23d8623128e48811e2",
+                "name": "Godot/FRT 3.5.2",
+                "size": 14774272,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-09-20_1106/frt_3.5.2.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "frt_3.5.3.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot/FRT 3.5.3",
+        "remote": {
+            "aarch64": {
+                "md5": "80bc1cd671116473c8001a5978355516",
+                "name": "Godot/FRT 3.5.3",
+                "size": 12775424,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-03-06_1019/frt_3.5.3.squashfs"
+            },
+            "armhf": {
+                "md5": "54d39434c3ceb75b527e934c18456c0b",
+                "name": "Godot/FRT 3.5.3",
+                "size": 12804096,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-03-10_0307/frt_3.5.3.armhf.squashfs"
+            },
+            "x86_64": {
+                "md5": "32b57a28a6129994673d33a74859b1af",
+                "name": "Godot/FRT 3.5.3",
+                "size": 14770176,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-09-20_1106/frt_3.5.3.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "frt_3.6.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot/FRT 3.6",
+        "remote": {
+            "aarch64": {
+                "md5": "e4ae381c50eb159fb28fe323dfda73a9",
+                "name": "Godot/FRT 3.6",
+                "size": 12324864,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-01-22_1104/frt_3.6.squashfs"
+            },
+            "armhf": {
+                "md5": "61663990b27727997508268b29933fe0",
+                "name": "Godot/FRT 3.6",
+                "size": 11419648,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-01-22_1104/frt_3.6.armhf.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "frt_3.7.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot/FRT 3.7 dev",
+        "remote": {
+            "aarch64": {
+                "md5": "a35b3eda24687c03c2b82e64e4b97692",
+                "name": "Godot/FRT 3.7 dev",
+                "size": 12820480,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-10-05_1657/frt_3.7.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "frt_4.0.4.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot/FRT 4.0.4",
+        "remote": {
+            "aarch64": {
+                "md5": "ef157b6be670eff984ab30d0e594171c",
+                "name": "Godot/FRT 4.0.4",
+                "size": 22716416,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-02-11_0846/frt_4.0.4.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "frt_4.1.3.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot/FRT 4.1.3",
+        "remote": {
+            "aarch64": {
+                "md5": "7afc70359868e56b2b0deaa496e765b2",
+                "name": "Godot/FRT 4.1.3",
+                "size": 23461888,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-02-11_0846/frt_4.1.3.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "gmtoolkit.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "GMToolkit",
+        "remote": {
+            "aarch64": {
+                "md5": "16540876e9fa0eead98376821741a8ee",
+                "name": "GMToolkit",
+                "size": 120782848,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-06-10_1636/gmtoolkit.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "godot_4.2.2.mono.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot 4.2.2 Mono",
+        "remote": {
+            "aarch64": {
+                "md5": "10d9029c574fffdb47ee03fe4c06daf4",
+                "name": "Godot 4.2.2 Mono",
+                "size": 22147072,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/godot_4.2.2.mono.squashfs"
+            },
+            "armhf": {
+                "md5": "1910ff8ac019d79e8c27c980f99c3eb6",
+                "name": "Godot 4.2.2 Mono",
+                "size": 20328448,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/godot_4.2.2.mono.armhf.squashfs"
+            },
+            "x86_64": {
+                "md5": "c10ad77651ca29e547d73754d6f86d57",
+                "name": "Godot 4.2.2 Mono",
+                "size": 23023616,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/godot_4.2.2.mono.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "godot_4.2.2.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot 4.2.2",
+        "remote": {
+            "aarch64": {
+                "md5": "11d4dc7126bbdcb1d8502e2ef771791a",
+                "name": "Godot 4.2.2",
+                "size": 22069248,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-03-11_0117/godot_4.2.2.squashfs"
+            },
+            "armhf": {
+                "md5": "a0341c583691736dcb3de4efa2b83684",
+                "name": "Godot 4.2.2",
+                "size": 20279296,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-03-11_0117/godot_4.2.2.armhf.squashfs"
+            },
+            "x86_64": {
+                "md5": "77721f39893ac3295272f5a3b51e9929",
+                "name": "Godot 4.2.2",
+                "size": 22958080,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-03-11_0117/godot_4.2.2.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "godot_4.3.mono.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot 4.3 Mono",
+        "remote": {
+            "aarch64": {
+                "md5": "c638b2d4ef40e1106049a2d377a58128",
+                "name": "Godot 4.3 Mono",
+                "size": 23605248,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/godot_4.3.mono.squashfs"
+            },
+            "armhf": {
+                "md5": "feb35f24cc7a17aae8b2930e18d70ebd",
+                "name": "Godot 4.3 Mono",
+                "size": 19308544,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/godot_4.3.mono.armhf.squashfs"
+            },
+            "x86_64": {
+                "md5": "130cf08f8eda7d617ef28a7e989d3565",
+                "name": "Godot 4.3 Mono",
+                "size": 24498176,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/godot_4.3.mono.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "godot_4.3.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot 4.3",
+        "remote": {
+            "aarch64": {
+                "md5": "039930a0cbfa58d82c29c152b1cb4dba",
+                "name": "Godot 4.3",
+                "size": 23515136,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-03-11_0117/godot_4.3.squashfs"
+            },
+            "armhf": {
+                "md5": "c4103a7743510b18629859f9d818ca95",
+                "name": "Godot 4.3",
+                "size": 22011904,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-03-11_0117/godot_4.3.armhf.squashfs"
+            },
+            "x86_64": {
+                "md5": "7570c1ffe7ad10f6911d256ff92e60d9",
+                "name": "Godot 4.3",
+                "size": 24436736,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-03-11_0117/godot_4.3.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "godot_4.4.1.mono.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot 4.4.1 Mono",
+        "remote": {
+            "aarch64": {
+                "md5": "592802dc25f5e3d6e2f726482e7abdae",
+                "name": "Godot 4.4.1 Mono",
+                "size": 25153536,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/godot_4.4.1.mono.squashfs"
+            },
+            "armhf": {
+                "md5": "c00f908821e40b9f0f6cee0951384e7a",
+                "name": "Godot 4.4.1 Mono",
+                "size": 24080384,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/godot_4.4.1.mono.armhf.squashfs"
+            },
+            "x86_64": {
+                "md5": "47af1e423542fc18cf531de2f48d0112",
+                "name": "Godot 4.4.1 Mono",
+                "size": 26247168,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/godot_4.4.1.mono.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "godot_4.4.1.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot 4.4.1",
+        "remote": {
+            "aarch64": {
+                "md5": "0b69c6a9da253db118410bead9f4b859",
+                "name": "Godot 4.4.1",
+                "size": 25075712,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-08-04_1325/godot_4.4.1.squashfs"
+            },
+            "armhf": {
+                "md5": "818fd74597786e3772b4d8671959832c",
+                "name": "Godot 4.4.1",
+                "size": 24014848,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-08-04_1325/godot_4.4.1.armhf.squashfs"
+            },
+            "x86_64": {
+                "md5": "31e61f0590d1fe82287043a1bd2d1c17",
+                "name": "Godot 4.4.1",
+                "size": 26173440,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-08-04_1325/godot_4.4.1.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "godot_4.4.mono.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot 4.4 Mono",
+        "remote": {
+            "aarch64": {
+                "md5": "b77c75242fcb7e0489cdea00503ab194",
+                "name": "Godot 4.4 Mono",
+                "size": 25137152,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/godot_4.4.mono.squashfs"
+            },
+            "armhf": {
+                "md5": "28b0417e54cf657f6fb84f3e6ef8ef2a",
+                "name": "Godot 4.4 Mono",
+                "size": 24059904,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/godot_4.4.mono.armhf.squashfs"
+            },
+            "x86_64": {
+                "md5": "1b18942fd824aab9c31d504a675b4b55",
+                "name": "Godot 4.4 Mono",
+                "size": 26247168,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/godot_4.4.mono.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "godot_4.4.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot 4.4",
+        "remote": {
+            "aarch64": {
+                "md5": "a15b9735113fdca2214c38ba8cf9a1a3",
+                "name": "Godot 4.4",
+                "size": 25055232,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-03-11_0117/godot_4.4.squashfs"
+            },
+            "armhf": {
+                "md5": "7614eb1c311d1a64174bff14d326a57e",
+                "name": "Godot 4.4",
+                "size": 24018944,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-03-11_0117/godot_4.4.armhf.squashfs"
+            },
+            "x86_64": {
+                "md5": "4a2d9d3457b1cc238b9a951763bbeecc",
+                "name": "Godot 4.4",
+                "size": 26157056,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-03-11_0117/godot_4.4.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "godot_4.5.mono.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot 4.5 Mono",
+        "remote": {
+            "aarch64": {
+                "md5": "c563bb5d661b4666a7ca997447127298",
+                "name": "Godot 4.5 Mono",
+                "size": 26882048,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/godot_4.5.mono.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "godot_4.5.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot 4.5",
+        "remote": {
+            "aarch64": {
+                "md5": "ea2c1777b6c3f0a0d8bbd043519877aa",
+                "name": "Godot 4.5",
+                "size": 26812416,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/godot_4.5.squashfs"
+            },
+            "armhf": {
+                "md5": "821cf2583180107c35402b2066dc19db",
+                "name": "Godot 4.5",
+                "size": 21905408,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-09-22_1747/godot_4.5.armhf.squashfs"
+            },
+            "x86_64": {
+                "md5": "bab8b20c617f7e9187316468bbdaaf9e",
+                "name": "Godot 4.5",
+                "size": 24150016,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-09-22_1747/godot_4.5.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "godot_4.6.3.mono.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot 4.6.3 Mono",
+        "remote": {
+            "aarch64": {
+                "md5": "7a02c09d6f8ace2513a6a41b5bb7a5d7",
+                "name": "Godot 4.6.3 Mono",
+                "size": 24424448,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-05-24_0536/godot_4.6.3.mono.squashfs"
+            },
+            "x86_64": {
+                "md5": "58151fdff908c23ad87675a84b881616",
+                "name": "Godot 4.6.3 Mono",
+                "size": 26324992,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-05-24_0536/godot_4.6.3.mono.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "godot_4.6.3.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot 4.6.3",
+        "remote": {
+            "aarch64": {
+                "md5": "92ce0dd917cec6ec3c14735feac7d362",
+                "name": "Godot 4.6.3",
+                "size": 24350720,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-05-24_0536/godot_4.6.3.squashfs"
+            },
+            "x86_64": {
+                "md5": "b13ddc8c98d400ba73039de68ec8e5e3",
+                "name": "Godot 4.6.3",
+                "size": 26238976,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-05-24_0536/godot_4.6.3.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "godot_4.7.1.mono.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot 4.7.1 Mono",
+        "remote": {
+            "aarch64": {
+                "md5": "6992490bd57df2a78ddbbd44bbc48cb2",
+                "name": "Godot 4.7.1 Mono",
+                "size": 24801280,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-08-05_0732/godot_4.7.1.mono.squashfs"
+            },
+            "x86_64": {
+                "md5": "3cc77af4a86c913f9faa81160e1126e5",
+                "name": "Godot 4.7.1 Mono",
+                "size": 26865664,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-08-05_0732/godot_4.7.1.mono.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "godot_4.7.1.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Godot 4.7.1",
+        "remote": {
+            "aarch64": {
+                "md5": "1ece785be5734220a4820675e9ec3c0c",
+                "name": "Godot 4.7.1",
+                "size": 24739840,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-08-05_0732/godot_4.7.1.squashfs"
+            },
+            "x86_64": {
+                "md5": "5bd4a00fe76e3bd2dfc07e0616e7ec19",
+                "name": "Godot 4.7.1",
+                "size": 26796032,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-08-05_0732/godot_4.7.1.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "mesa_pkg_0.1.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Mesapack 0.1",
+        "remote": {
+            "aarch64": {
+                "md5": "793a28028b40c3023fc1094e41faba61",
+                "name": "Mesapack 0.1",
+                "size": 57966592,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-02-11_0956/mesa_pkg_0.1.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "mono-6.12.0.122-aarch64.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Mono 6.12.0.122",
+        "remote": {
+            "aarch64": {
+                "md5": "dc7145731bf17610c13c07d6e69de550",
+                "name": "Mono 6.12.0.122",
+                "size": 262057984,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-02-11_0846/mono-6.12.0.122-aarch64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "pmjs_v1.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "PMJS v1",
+        "remote": {
+            "aarch64": {
+                "md5": "7a589254cc33e95a24be7c3960461659",
+                "name": "PMJS v1",
+                "size": 53182464,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-11-14_2003/pmjs_v1.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "python_3.11.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Python 3.11",
+        "remote": {
+            "aarch64": {
+                "md5": "9b9ddf7df36ff403daf024fce47a9fcd",
+                "name": "Python 3.11",
+                "size": 33320960,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-05-12_1513/python_3.11.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "pyxel_2.2.8_python_3.11.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Pyxel 2.2.8",
+        "remote": {
+            "aarch64": {
+                "md5": "965f1a8349165fa51af71768c93a10e5",
+                "name": "Pyxel 2.2.8",
+                "size": 37130240,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-12-14_0955/pyxel_2.2.8_python_3.11.squashfs"
+            },
+            "x86_64": {
+                "md5": "a206a24817354299f99aea712db4fb24",
+                "name": "Pyxel 2.2.8",
+                "size": 47755264,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-12-13_1501/pyxel_2.2.8_python_3.11_x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "pyxel_2.3.18_python_3.11.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Pyxel 2.3.18",
+        "remote": {
+            "aarch64": {
+                "md5": "b10e4e27ba373e436fa4a06e05da0b00",
+                "name": "Pyxel 2.3.18",
+                "size": 51986432,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-07-16_2108/pyxel_2.3.18_python_3.11.squashfs"
+            },
+            "x86_64": {
+                "md5": "8abc1f905cc37e1d504eea537a752e79",
+                "name": "Pyxel 2.3.18",
+                "size": 57233408,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-07-16_2108/pyxel_2.3.18_python_3.11_x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "pyxel_2.4.6_python_3.11.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Pyxel 2.4.6",
+        "remote": {
+            "aarch64": {
+                "md5": "23985f11591de0caaf1c03040ca3eeee",
+                "name": "Pyxel 2.4.6",
+                "size": 54341632,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-22_1131/pyxel_2.4.6_python_3.11.squashfs"
+            },
+            "x86_64": {
+                "md5": "ccd02b572929763afa4b7193cc814677",
+                "name": "Pyxel 2.4.6",
+                "size": 57266176,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-22_1131/pyxel_2.4.6_python_3.11_x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "pyxel_2.9.5_python_3.11.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Pyxel 2.9.5",
+        "remote": {
+            "aarch64": {
+                "md5": "1cc21cd897159dc13b1b823009308045",
+                "name": "Pyxel 2.9.5",
+                "size": 72654848,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-06-22_1100/pyxel_2.9.5_python_3.11.squashfs"
+            },
+            "x86_64": {
+                "md5": "2fd69e7717ea0cb89166c696225105a0",
+                "name": "Pyxel 2.9.5",
+                "size": 75886592,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-06-22_1100/pyxel_2.9.5_python_3.11_x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "qt6-eglfs-6.6.3.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Qt6/EGLFS 6.6.3",
+        "remote": {
+            "aarch64": {
+                "md5": "dc347c34e9e88c7c089fde7317c4e524",
+                "name": "Qt6/EGLFS 6.6.3",
+                "size": 40517632,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-09-02_1146/qt6-eglfs-6.6.3.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "renpy_8.1.3.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Ren'Py 8.1.3",
+        "remote": {
+            "aarch64": {
+                "md5": "103212c880e946647383260cc6658c99",
+                "name": "Ren'Py 8.1.3",
+                "size": 15757312,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-03-11_0117/renpy_8.1.3.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "renpy_8.3.4.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Ren'Py 8.3.4",
+        "remote": {
+            "aarch64": {
+                "md5": "f409354ae4c27f5d7554db53b3809896",
+                "name": "Ren'Py 8.3.4",
+                "size": 26169344,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-03-06_1114/renpy_8.3.4.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "rlvm.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Real Live VM",
+        "remote": {
+            "aarch64": {
+                "md5": "7e971304ec52e53c4b9c447d8db442b9",
+                "name": "Real Live VM",
+                "size": 8335360,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-11-12_1249/rlvm.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "solarus-1.6.5.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Solarus 1.6.5",
+        "remote": {
+            "aarch64": {
+                "md5": "e111f507cb976128a41d4bf3874d2731",
+                "name": "Solarus 1.6.5",
+                "size": 1904640,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-02-11_0846/solarus-1.6.5.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "weston_pkg_0.2.squashfs": {
+        "local": {
+            "arch": "aarch64",
+            "md5": "0a761c28877625861d9c9c4326664428",
+            "status": "Verified"
+        },
+        "name": "Westonpack 0.2",
+        "remote": {
+            "aarch64": {
+                "md5": "0a761c28877625861d9c9c4326664428",
+                "name": "Westonpack 0.2",
+                "size": 55398400,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-07-24_0745/weston_pkg_0.2.squashfs"
+            },
+            "x86_64": {
+                "md5": "cf61ca147b3a6e6cf8a2a334c91f4dc7",
+                "name": "Westonpack 0.2",
+                "size": 12288,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-08-31_0235/weston_pkg_0.2.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "zulu11.48.21-ca-jdk11.0.11-linux.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Java jdk11.0.11",
+        "remote": {
+            "aarch64": {
+                "md5": "fd4e76c68a2660159a02ad249e073955",
+                "name": "Java jdk11.0.11",
+                "size": 198504448,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-11-09_0736/zulu11.48.21-ca-jdk11.0.11-linux.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "zulu17.48.15-ca-jdk17.0.10-linux.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Java jdk17.0.10",
+        "remote": {
+            "aarch64": {
+                "md5": "dee4a837e8bb2f04e3bc5eb21b9c073b",
+                "name": "Java jdk17.0.10",
+                "size": 198959104,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-11-09_0618/zulu17.48.15-ca-jdk17.0.10-linux.squashfs"
+            },
+            "armhf": {
+                "md5": "3ae2ac56634d29602ce42c6ac03fc90b",
+                "name": "Java jdk17.0.10",
+                "size": 183930880,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-04-20_1331/zulu17.48.15-ca-jdk17.0.10-linux.armhf.squashfs"
+            },
+            "x86_64": {
+                "md5": "bda12d7a7afdec0687084a6828115790",
+                "name": "Java jdk17.0.10",
+                "size": 199073792,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-05-02_0733/zulu17.48.15-ca-jdk17.0.10-linux.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "zulu17.54.21-ca-jre17.0.13-linux.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Java jre17.0.13",
+        "remote": {
+            "aarch64": {
+                "md5": "fe012526d93c2f19018a8880b10120d6",
+                "name": "Java jre17.0.13",
+                "size": 46895104,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-01-20_2237/zulu17.54.21-ca-jre17.0.13-linux.squashfs"
+            },
+            "x86_64": {
+                "md5": "e4431007333d3992fffb84f33dbac5f1",
+                "name": "Java jre17.0.13",
+                "size": 46977024,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-08-31_0235/zulu17.54.21-ca-jre17.0.13-linux.x86_64.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "zulu23.32.11-ca-jre23.0.2-linux.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Java jre23.0.2",
+        "remote": {
+            "aarch64": {
+                "md5": "8d805e2de52c7222972c078e0ec15255",
+                "name": "Java jre23.0.2",
+                "size": 52232192,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-04-28_0944/zulu23.32.11-ca-jre23.0.2-linux.squashfs"
+            }
+        },
+        "status": "Unknown"
+    },
+    "zulu8.86.0.25-ca-jdk8.0.452-linux.squashfs": {
+        "local": {
+            "arch": null,
+            "md5": null,
+            "status": "Not Installed"
+        },
+        "name": "Java jdk8.0.452",
+        "remote": {
+            "aarch64": {
+                "md5": "c04647ed071ae56e7cdf327fd622420f",
+                "name": "Java jdk8.0.452",
+                "size": 55029760,
+                "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-05-08_2151/zulu8.86.0.25-ca-jdk8.0.452-linux.squashfs"
+            }
+        },
+        "status": "Unknown"
+    }
+}

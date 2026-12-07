@@ -1,0 +1,63 @@
+#!/bin/bash
+#
+# SPDX-License-Identifier: MIT
+#
+
+# TODO: check this
+CUR_TTY=/dev/tty0
+
+export controlfolder="/mnt/SDCARD/Apps/PortMaster/PortMaster"
+export directory="mnt/SDCARD/Data"
+
+# For TSP Crossmix
+if [[ -f "/mnt/SDCARD/System/etc/ex_config" ]]; then
+    source "/mnt/SDCARD/System/etc/ex_config"
+fi
+
+if ! command -v pkill >/dev/null 2>&1 && [[ -x "$controlfolder/trimui/pkill" ]]; then
+    export PATH="$controlfolder/trimui:$PATH"
+fi
+
+PM_SCRIPTNAME="$(basename "${PM_SCRIPTNAME:-$0}")"
+PM_PORTNAME="${PM_SCRIPTNAME%.sh}"
+
+if [ -z "$PM_PORTNAME" ]; then
+    PM_PORTNAME="Port"
+fi
+
+export ESUDO=""
+export ESUDOKILL="-1" # for 351Elec and EmuELEC use "-1" (numeric one) or "-k" 
+export SDL_GAMECONTROLLERCONFIG_FILE="$controlfolder/gamecontrollerdb.txt"
+# export SDL_GAMECONTROLLERCONFIG=$(grep "Deeplay" "/usr/lib/gamecontrollerdb.txt")
+
+get_controls() {
+
+    local DEVICE=""
+
+    if grep -q "TRIMUI Player1" /proc/bus/input/devices 2>/dev/null; then
+        DEVICE="030000005e0400008e02000014010000"
+    fi
+
+    local SDLDB="$controlfolder/gamecontrollerdb.txt"
+    export SDL_GAMECONTROLLERCONFIG_FILE="/tmp/pm_gamecontrollerdb.txt"
+
+    if [[ -n "$DEVICE" && -f "$SDLDB" ]]; then
+        # TG5050 input check: the bottom button reports BTN_SOUTH (b0).
+        # Keep SDL Xbox positions without swapping AB or XY.
+        grep -e "$DEVICE" "$SDLDB" > "$SDL_GAMECONTROLLERCONFIG_FILE" 2>/dev/null || true
+    fi
+
+    if [[ ! -s "$SDL_GAMECONTROLLERCONFIG_FILE" && -f "$SDLDB" ]]; then
+        cp -f "$SDLDB" "$SDL_GAMECONTROLLERCONFIG_FILE"
+    fi
+    
+    touch "$SDL_GAMECONTROLLERCONFIG_FILE"
+    sdl_controllerconfig="$(cat "$SDL_GAMECONTROLLERCONFIG_FILE" 2>/dev/null || echo "")"
+    export SDL_GAMECONTROLLERCONFIG="$sdl_controllerconfig"
+}
+
+source $controlfolder/device_info.txt
+source $controlfolder/funcs.txt
+
+export GPTOKEYB2="$ESUDO env LD_PRELOAD=$controlfolder/libinterpose.aarch64.so $controlfolder/gptokeyb2 $ESUDOKILL"
+export GPTOKEYB="$ESUDO $controlfolder/gptokeyb $ESUDOKILL"

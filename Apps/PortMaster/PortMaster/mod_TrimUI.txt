@@ -1,0 +1,40 @@
+#!/bin/bash
+#
+# SPDX-License-Identifier: MIT
+#
+
+## Modular - TRIMUI
+# 
+# A modular file that is sourced for specific script lines required by ports running on TRIMUI STOCK or CrossMix.
+#
+# usage `[ -f "${controlfolder}/mod_${CFW_NAME}.txt" ] && source "${controlfolder}/mod_${CFW_NAME}.txt"`
+
+# Set virtual screen
+CUR_TTY="/dev/fd/1"
+
+# Use for Godot 2
+GODOT2_OPTS="-r ${DISPLAY_WIDTH}x${DISPLAY_HEIGHT} -f"
+
+# Use for Godot 3+
+GODOT_OPTS="--resolution ${DISPLAY_WIDTH}x${DISPLAY_HEIGHT} -f"
+
+# Fix squashfs runtime mounts
+[ ! -d "/mnt/SDCARD/Data/home" ] && mkdir "/mnt/SDCARD/Data/home"
+export HOME="/mnt/SDCARD/Data/home"
+
+# tg5050-fix: shared compatibility libraries for ports packaged against
+# other firmwares (e.g. ffmpeg 4.x libav* for Aleph One / Marathon ports,
+# which this firmware does not ship). The port's own libs and gl4es take
+# priority; these are a fallback so RTR ports "just work".
+if [ -d "$controlfolder/extralibs" ]; then
+    export LD_LIBRARY_PATH="$controlfolder/extralibs:$LD_LIBRARY_PATH"
+fi
+
+pm_platform_helper() {
+    if [ -e "$PM_PIPE" ]; then
+        PortMasterDialogExit
+    fi
+
+    # DO SOMETHING HERE
+    printf ""
+}

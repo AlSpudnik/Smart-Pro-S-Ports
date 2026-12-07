@@ -1,0 +1,10 @@
+{
+    "package": "portmaster-freedroid",
+    "label": "Freedroid",
+    "icontop": "icon.png",
+    "icon": "",
+    "background": "background.png",
+    "themecolor": "61A8DD",
+    "launch": "/mnt/SDCARD/Data/ports/Freedroid.sh",
+    "description": "The game tells the story of a world destroyed by a conflict between robots and their human masters. Play as Tux in a quest to save the world from the murderous rebel bots who know no mercy. You get to choose which path you wish to follow, and freedom of choice is everywhere in the game."
+}

@@ -1,0 +1,10 @@
+{
+    "package": "portmaster-margot-beatrice.adventure",
+    "label": "Margot-Beatrice Adventure",
+    "icontop": "icon.png",
+    "icon": "",
+    "background": "background.png",
+    "themecolor": "61A8DD",
+    "launch": "/mnt/SDCARD/Data/ports/Margot-Beatrice\\ Adventure.sh",
+    "description": "The courageous princess Margot-Béatrice try to re-take the forest gem but she encounter a terrible (in every way) sorcerer that emprison her in a cristal prison. She now forced to call her animal friends to free her and save the forest."
+}

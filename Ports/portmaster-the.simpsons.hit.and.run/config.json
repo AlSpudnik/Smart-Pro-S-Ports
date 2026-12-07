@@ -1,0 +1,10 @@
+{
+    "package": "portmaster-the.simpsons.hit.and.run",
+    "label": "The Simpsons Hit and Run",
+    "icontop": "icon.png",
+    "icon": "",
+    "background": "background.png",
+    "themecolor": "61A8DD",
+    "launch": "/mnt/SDCARD/Data/ports/The\\ Simpsons\\ Hit\\ and\\ Run.sh",
+    "description": "A Port"
+}

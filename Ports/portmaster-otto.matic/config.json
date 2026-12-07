@@ -1,0 +1,10 @@
+{
+    "package": "portmaster-otto.matic",
+    "label": "OttoMatic",
+    "icontop": "icon.png",
+    "icon": "",
+    "background": "background.png",
+    "themecolor": "61A8DD",
+    "launch": "/mnt/SDCARD/Data/ports/Otto\\ Matic.sh",
+    "description": "This is Pangea Software’s Otto Matic. Take control of the robot Otto Matic and save earth from aliens from Planet X"
+}

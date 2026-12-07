@@ -1,0 +1,21 @@
+{
+  "label": "Atari 5200",
+  "icontop": "../_theme/ic-atari5200.png",
+  "icon": "../_theme/ic-atari5200.png",
+  "background": "../_theme/bg-atari5200.png",
+  "themecolor": "A3B8E9",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/ATARI5200",
+  "imgpath": "../../Imgs/ATARI5200",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|a52|bin|zip",
+  "gamelist": "../../Roms/ATARI5200/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "A5200 (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "label": "Intellivision",
+  "icontop": "../_theme/ic-intv.png",
+  "icon": "../_theme/ic-intv.png",
+  "background": "../_theme/bg-intv.png",
+  "themecolor": "CFAC75",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/INTV",
+  "imgpath": "../../Imgs/INTV",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|bin|int|rom|zip",
+  "gamelist": "../../Roms/INTV/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Freeintv (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

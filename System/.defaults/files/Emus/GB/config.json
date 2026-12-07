@@ -1,0 +1,26 @@
+{
+  "label": "Game Boy",
+  "icontop": "../_theme/ic-gb.png",
+  "icon": "",
+  "background": "../_theme/bg-gb.png",
+  "themecolor": "00FF00",
+  "effectsh": "effect.sh",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/GB",
+  "imgpath": "../../Imgs/GB",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|gb|gbc|zip|dmg",
+  "launchlist": [
+    {
+      "name": "Gambatte (Default)",
+      "launch": "launch.sh"
+    },
+    {
+      "name": "mGBA",
+      "launch": "launch_mgba.sh"
+    }
+  ],
+  "gamelist": "../../Roms/GB/gamelist.xml"
+}

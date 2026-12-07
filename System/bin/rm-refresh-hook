@@ -1,0 +1,58 @@
+#!/bin/sh
+# rm hook for the stock MainUI "Refresh Roms" action.
+#
+# Stock Refresh Roms = MainUI deletes the console's game-list cache
+# (<SYS>_cache7.db) and rebuilds it itself from gamelist.xml.  gamelist.xml
+# was only updated at boot, so games added or removed since then never showed.
+# This hook does TWO things:
+#   1. before the delete: run a quick sync (gamelist.xml / map.txt / posters /
+#      console visibility), so the stock rebuild that follows reads an
+#      up-to-date gamelist.xml;
+#   2. after the delete: rebuild the cache rows for consoles whose ROMs live
+#      in sub-folders (folder rows + parent paths).  The stock rebuild only
+#      writes flat rows, so without this step folder contents would disappear
+#      from the game menu until the next full refresh pass.
+# Nothing is restarted by the hook, so Refresh Roms behaves like stock, only
+# correct.  A game deleted from the menu is removed natively by MainUI (no rm),
+# so its xml entry/alias/posters are cleaned by this same sync on the next
+# refresh.
+REAL_RM=/bin/rm
+PY=/usr/bin/python3
+TOOL=/mnt/SDCARD/System/tools/rom-refresh.py
+STAMP=/tmp/rom-refresh.rmstamp
+LOG=/tmp/rom-refresh.log
+DONE=0
+
+for arg in "$@"; do
+  case "$arg" in
+    /mnt/SDCARD/Roms/*_cache7.db|/mnt/SDCARD/Emus/*/../../Roms/*_cache7.db)
+      if [ "$DONE" -eq 0 ] && [ -f "$TOOL" ]; then
+        DONE=1
+        now=$(date +%s)
+        last=0
+        [ -r "$STAMP" ] && last=$(cat "$STAMP" 2>/dev/null)
+        case "$last" in ''|*[!0-9]*) last=0 ;; esac
+        if [ $((now - last)) -ge 8 ]; then
+          "$PY" "$TOOL" --sync-only --quiet >>"$LOG" 2>&1
+          date +%s > "$STAMP" 2>/dev/null
+        fi
+      fi
+      ;;
+  esac
+done
+
+"$REAL_RM" "$@"
+rc=$?
+
+# stage 2: put the folder rows back once the stock rebuild has settled.
+for arg in "$@"; do
+  case "$arg" in
+    /mnt/SDCARD/Roms/*_cache7.db|/mnt/SDCARD/Emus/*/../../Roms/*_cache7.db)
+      if [ -f "$TOOL" ]; then
+        ( sleep 3; "$PY" "$TOOL" --cache-only --quiet >>"$LOG" 2>&1 ) &
+      fi
+      ;;
+  esac
+done
+
+exit $rc

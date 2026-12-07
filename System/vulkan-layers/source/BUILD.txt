@@ -1,0 +1,11 @@
+VK_LAYER_TG5050_heapcap
+
+Caps the Vulkan memory heap size an app sees (TG5050_VK_HEAP_CAP_MB, default 256) and refuses any
+single device-memory allocation above TG5050_VK_ALLOC_CAP_MB (default 200), so Vulkan apps size their
+buffers to fit the 1 GB shared RAM. Enable per launch with:
+  VK_LAYER_PATH=/mnt/SDCARD/System/vulkan-layers VK_INSTANCE_LAYERS=VK_LAYER_TG5050_heapcap
+(Emus/N3DS/run.py does this for the Vulkan launch option.)
+
+Rebuild (any machine with Zig 0.13.0, e.g. pip install ziglang==0.13.0):
+  python -m ziglang cc -target aarch64-linux-gnu.2.31 -mcpu=cortex_a55 -O2 -shared -fPIC \
+    -fvisibility=hidden -o libVkLayer_tg5050_heapcap.so layer.c -Wl,--strip-all

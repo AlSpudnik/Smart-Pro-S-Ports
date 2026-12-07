@@ -1,0 +1,27 @@
+{
+  "label": "Nintendo NES",
+  "label.ch.lang": "FC",
+  "icontop": "../_theme/ic-fc.png",
+  "icon": "",
+  "background": "../_theme/bg-fc.png",
+  "effectsh": "effect.sh",
+  "themecolor": "991615",
+  "launch": "launch_nestopia.sh",
+  "rompath": "../../Roms/FC",
+  "imgpath": "../../Imgs/FC",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|fds|nes|unf|unif|zip",
+  "launchlist": [
+    {
+      "name": "FCEUmm",
+      "launch": "launch.sh"
+    },
+    {
+      "name": "Nestopia (Default)",
+      "launch": "launch_nestopia.sh"
+    }
+  ],
+  "gamelist": "../../Roms/FC/gamelist.xml"
+}

@@ -1,0 +1,8 @@
+{
+  "label": "Game Scraper",
+  "icon": "/mnt/SDCARD/Apps/GameScraper/icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "ScreenScraper metadata, artwork and game name updates",
+  "icontop": ""
+}

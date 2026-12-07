@@ -1,0 +1,37 @@
+{
+  "label": "Nintendo64",
+  "icontop": "../_theme/ic-n64.png",
+  "icon": "",
+  "background": "../_theme/bg-n64.png",
+  "themecolor": "FFFF88",
+  "launch": "launch_updated.sh",
+  "rompath": "../../Roms/N64",
+  "imgpath": "../../Imgs/N64",
+  "useswap": 1,
+  "shortname": 0,
+  "hidebios": 1,
+  "launchlist": [
+    {
+      "name": "Mupen64Plus-Next",
+      "launch": "launch_mupen64_next.sh"
+    },
+    {
+      "name": "Mupen64Plus",
+      "launch": "launch_mupen64.sh"
+    },
+    {
+      "name": "ParaLLEl N64",
+      "launch": "launch_paralleln64.sh"
+    },
+    {
+      "name": "Standalone RICE GFX",
+      "launch": "launch_mupen64_standalone_rice.sh"
+    },
+    {
+      "name": "Standalone GLideN64 (Default)",
+      "launch": "launch_updated.sh"
+    }
+  ],
+  "extlist": "7z|n64|v64|z64|zip|ndd|u1",
+  "gamelist": "../../Roms/N64/gamelist.xml"
+}

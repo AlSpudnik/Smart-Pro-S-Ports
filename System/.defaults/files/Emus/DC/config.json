@@ -1,0 +1,36 @@
+{
+  "label": "Dreamcast",
+  "icontop": "../_theme/ic-dc.png",
+  "icon": "",
+  "effectsh": "effect.sh",
+  "background": "../_theme/bg-dc.png",
+  "themecolor": "FFFFFF",
+  "launch": "launch_flycast2.7.sh",
+  "rompath": "../../Roms/DC",
+  "imgpath": "../../Imgs/DC",
+  "useswap": 1,
+  "shortname": 0,
+  "hidebios": 1,
+  "launchlist": [
+    {
+      "name": "Flycast 2.7 SA (Default)",
+      "launch": "launch_flycast2.7.sh"
+    },
+    {
+      "name": "Flycast 2.5 SA",
+      "name.ch.lang": "Flycast\u72ec\u7acb\u72482.5",
+      "launch": "launch_flycast2.5.sh"
+    },
+    {
+      "name": "Flycast 2.7 RA Vulkan",
+      "name.ch.lang": "Flycast\u5168\u80fd\u6a21\u62df\u5668\u7248(RA)",
+      "launch": "launch.sh"
+    },
+    {
+      "name": "Flycast 2.7 RA GLES",
+      "launch": "launch_gles.sh"
+    }
+  ],
+  "extlist": "7z|cdi|chd|cue|gdi|m3u|zip",
+  "gamelist": "../../Roms/DC/gamelist.xml"
+}

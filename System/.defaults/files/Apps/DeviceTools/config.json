@@ -1,0 +1,7 @@
+{
+  "label": "Device Tools",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "UDISK swap controls and desktop junk cleanup"
+}

@@ -1,0 +1,29 @@
+{
+  "label": "Sega Naomi",
+  "icontop": "../_theme/ic-naomi.png",
+  "icon": "../_theme/ic-naomi.png",
+  "background": "../_theme/bg-naomi.png",
+  "themecolor": "62AFFF",
+  "launch": "launch_flycast2.7.sh",
+  "rompath": "../../Roms/NAOMI",
+  "imgpath": "../../Imgs/NAOMI",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|bin|chd|dat|lst|zip",
+  "gamelist": "../../Roms/NAOMI/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Flycast 2.7 SA (Default)",
+      "launch": "launch_flycast2.7.sh"
+    },
+    {
+      "name": "Flycast RetroArch Vulkan",
+      "launch": "launch.sh"
+    },
+    {
+      "name": "Flycast 2.7 OpenGL ES",
+      "launch": "launch_gles.sh"
+    }
+  ]
+}

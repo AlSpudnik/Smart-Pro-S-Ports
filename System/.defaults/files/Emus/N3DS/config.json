@@ -1,0 +1,25 @@
+{
+  "label": "Nintendo 3DS",
+  "icontop": "../_theme/ic-n3ds.png",
+  "icon": "../_theme/ic-n3ds.png",
+  "background": "../_theme/bg-n3ds.png",
+  "themecolor": "F7941D",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/N3DS",
+  "imgpath": "../../Imgs/N3DS",
+  "useswap": 1,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "3ds|cci|cxi|3dsx|zcci|zcxi|z3dsx|elf|axf|app",
+  "gamelist": "../../Roms/N3DS/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Azahar 2126.2 Vulkan High Performance (Default)",
+      "launch": "launch.sh"
+    },
+    {
+      "name": "Azahar 2126.2 OpenGL High Performance",
+      "launch": "launch_gl.sh"
+    }
+  ]
+}

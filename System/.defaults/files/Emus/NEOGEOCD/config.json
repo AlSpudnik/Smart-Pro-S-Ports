@@ -1,0 +1,21 @@
+{
+  "label": "Neo Geo CD",
+  "icontop": "../_theme/ic-neogeocd.png",
+  "icon": "../_theme/ic-neogeocd.png",
+  "background": "../_theme/bg-neogeocd.png",
+  "themecolor": "FFCA39",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/NEOGEOCD",
+  "imgpath": "../../Imgs/NEOGEOCD",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|chd|cue|zip",
+  "gamelist": "../../Roms/NEOGEOCD/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Neocd (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

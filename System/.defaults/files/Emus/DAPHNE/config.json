@@ -1,0 +1,25 @@
+{
+  "label": "Laserdisc",
+  "icontop": "../_theme/ic-daphne.png",
+  "icon": "../_theme/ic-daphne.png",
+  "background": "../_theme/bg-daphne.png",
+  "themecolor": "C8A24A",
+  "launch": "launch_singe.sh",
+  "rompath": "../../Roms/DAPHNE",
+  "imgpath": "../../Imgs/DAPHNE",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "zip|daphne|singe",
+  "gamelist": "../../Roms/DAPHNE/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Hypseus Singe 2.12.1 (Default)",
+      "launch": "launch_singe.sh"
+    },
+    {
+      "name": "Hypseus 1.3.0",
+      "launch": "launch_hypseus.sh"
+    }
+  ]
+}

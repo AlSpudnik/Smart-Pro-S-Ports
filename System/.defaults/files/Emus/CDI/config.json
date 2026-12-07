@@ -1,0 +1,25 @@
+{
+  "label": "Philips CD-i",
+  "icontop": "../_theme/ic-cdi.png",
+  "icon": "",
+  "background": "../_theme/bg-cdi.png",
+  "themecolor": "88CCFF",
+  "launch": "launch_opencdi.sh",
+  "rompath": "../../Roms/CDI",
+  "imgpath": "../../Imgs/CDI",
+  "useswap": 1,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "chd|iso|cue",
+  "gamelist": "../../Roms/CDI/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "OpenCDi (Default)",
+      "launch": "launch_opencdi.sh"
+    },
+    {
+      "name": "Same Cdi",
+      "launch": "launch.sh"
+    }
+  ]
+}

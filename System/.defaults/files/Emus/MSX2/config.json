@@ -1,0 +1,21 @@
+{
+  "label": "MSX2",
+  "icontop": "../_theme/ic-msx2.png",
+  "icon": "../_theme/ic-msx2.png",
+  "background": "../_theme/bg-msx2.png",
+  "themecolor": "3498DB",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/MSX2",
+  "imgpath": "../../Imgs/MSX2",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|cas|dsk|mx1|mx2|rom|zip|fdi|m3u",
+  "gamelist": "../../Roms/MSX2/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Fmsx (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

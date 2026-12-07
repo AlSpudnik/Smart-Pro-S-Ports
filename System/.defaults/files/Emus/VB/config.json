@@ -1,0 +1,21 @@
+{
+  "label": "Nintendo Virtual Boy",
+  "icontop": "../_theme/ic-vb.png",
+  "icon": "../_theme/ic-vb.png",
+  "background": "../_theme/bg-vb.png",
+  "themecolor": "3498DB",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/VB",
+  "imgpath": "../../Imgs/VB",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|bin|vb|vboy|zip",
+  "gamelist": "../../Roms/VB/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Mednafen Vb (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

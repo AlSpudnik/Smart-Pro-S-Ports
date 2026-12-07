@@ -1,0 +1,52 @@
+[
+  {
+    "module": "zram",
+    "bytes": 41656,
+    "sha256": "b8142fb1636d4ef1d1e918c4675c0c1dc84675c898e1b9a46c8b420bb4768716",
+    "metadata": [
+      "depends=zsmalloc",
+      "name=zram",
+      "vermagic=5.15.147 SMP preempt mod_unload aarch64"
+    ]
+  },
+  {
+    "module": "zsmalloc",
+    "bytes": 37008,
+    "sha256": "37d436e094e16e97e2cfa03591a92797daa67acfeae3cb2b6b700f20a29ae247",
+    "metadata": [
+      "depends=",
+      "name=zsmalloc",
+      "vermagic=5.15.147 SMP preempt mod_unload aarch64"
+    ]
+  },
+  {
+    "module": "lzo",
+    "bytes": 7272,
+    "sha256": "1e0d87601ffa2f4ef8263cbb63bf619335254ddf972ef587544a68d22af43cfa",
+    "metadata": [
+      "depends=lzo_compress",
+      "name=lzo",
+      "vermagic=5.15.147 SMP preempt mod_unload aarch64"
+    ]
+  },
+  {
+    "module": "lzo-rle",
+    "bytes": 7304,
+    "sha256": "15a00dcd44308aefff83e38bae538ece4d1ed799ee98f5ddbf00eeb548dfcbc1",
+    "metadata": [
+      "depends=lzo_compress",
+      "name=lzo_rle",
+      "vermagic=5.15.147 SMP preempt mod_unload aarch64"
+    ]
+  },
+  {
+    "module": "lzo_compress",
+    "bytes": 6080,
+    "sha256": "b73fb23ce30920e1c68e9b3b07728adaba75e8b31058046a7944081253fe70b3",
+    "metadata": [
+      "depends=",
+      "name=lzo_compress",
+      "vermagic=5.15.147 SMP preempt mod_unload aarch64"
+    ]
+  }
+]

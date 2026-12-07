@@ -1,0 +1,21 @@
+{
+  "label": "PC Engine",
+  "icontop": "../_theme/ic-pce.png",
+  "icon": "",
+  "background": "../_theme/bg-pce.png",
+  "themecolor": "EA483F",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/PCE",
+  "imgpath": "../../Imgs/PCE",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|cue|pce|zip|sgx|ccd|chd|toc|m3u",
+  "gamelist": "../../Roms/PCE/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Mednafen Supergrafx (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

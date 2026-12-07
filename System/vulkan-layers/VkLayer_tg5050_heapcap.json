@@ -1,0 +1,14 @@
+{
+  "file_format_version": "1.1.2",
+  "layer": {
+    "name": "VK_LAYER_TG5050_heapcap",
+    "type": "GLOBAL",
+    "library_path": "./libVkLayer_tg5050_heapcap.so",
+    "api_version": "1.3.0",
+    "implementation_version": "1",
+    "description": "Caps the reported Vulkan heap size on the 1 GB TG5050 (default 256 MB)",
+    "functions": {
+      "vkNegotiateLoaderLayerInterfaceVersion": "vkNegotiateLoaderLayerInterfaceVersion"
+    }
+  }
+}

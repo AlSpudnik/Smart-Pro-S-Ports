@@ -1,0 +1,7 @@
+{
+  "label": "Console Perf",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "Per-console CPU, GPU and fan configurator: cores, governors, frequency ranges, GPU clock, pinning and profiles, plus live temperatures and a custom fan curve."
+}

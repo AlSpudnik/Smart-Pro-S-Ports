@@ -1,0 +1,26 @@
+{
+  "label": "Nintendo DS",
+  "icontop": "../_theme/ic-nds.png",
+  "icon": "../_theme/ic-nds.png",
+  "background": "../_theme/bg-nds.png",
+  "launch": "launch_original.sh",
+  "themecolor": "FF8800",
+  "iconsel": "",
+  "rompath": "../../Roms/NDS",
+  "imgpath": "../../Imgs/NDS",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "launchlist": [
+    {
+      "name": "Drastic (Default)",
+      "launch": "launch_original.sh"
+    },
+    {
+      "name": "melonDS DS 1.4.0",
+      "launch": "launch_melonds.sh"
+    }
+  ],
+  "extlist": "7z|nds|zip",
+  "gamelist": "../../Roms/NDS/gamelist.xml"
+}

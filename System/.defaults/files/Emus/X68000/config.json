@@ -1,0 +1,21 @@
+{
+  "label": "Sharp X68000",
+  "icontop": "../_theme/ic-x68000.png",
+  "icon": "../_theme/ic-x68000.png",
+  "background": "../_theme/bg-x68000.png",
+  "themecolor": "EE626C",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/X68000",
+  "imgpath": "../../Imgs/X68000",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "2hd|7z|88d|cmd|d88|dim|dup|hdf|hdm|img|m3u|xdf|zip",
+  "gamelist": "../../Roms/X68000/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Px68K (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

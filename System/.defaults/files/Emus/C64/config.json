@@ -1,0 +1,21 @@
+{
+  "label": "Commodore 64",
+  "icontop": "../_theme/ic-c64.png",
+  "icon": "../_theme/ic-c64.png",
+  "background": "../_theme/bg-c64.png",
+  "themecolor": "3498DB",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/C64",
+  "imgpath": "../../Imgs/C64",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|crt|d64|d81|m3u|prg|t64|tap|zip|d71|d80|d82|g64|g41|x64|p00|bin|gz|d6z|d7z|d8z|g6z|g4z|x6z|cmd|vfl|vsf|nib|nbz|d2m|d4m",
+  "gamelist": "../../Roms/C64/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Vice X64 (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

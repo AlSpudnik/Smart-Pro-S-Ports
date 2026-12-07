@@ -1,0 +1,21 @@
+{
+  "label": "Atari Jaguar",
+  "icontop": "../_theme/ic-jaguar.png",
+  "icon": "../_theme/ic-jaguar.png",
+  "background": "../_theme/bg-jaguar.png",
+  "themecolor": "4FA1D5",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/JAGUAR",
+  "imgpath": "../../Imgs/JAGUAR",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|abs|bin|cdi|cof|cue|iso|j64|jag|prg|rom|zip",
+  "gamelist": "../../Roms/JAGUAR/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Atari Jaguar (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

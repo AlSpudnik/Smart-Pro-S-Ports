@@ -1,0 +1,8 @@
+{
+ "enabled": true,
+ "freeze": true,
+ "dmc_ondemand": true,
+ "offline_cpus": true,
+ "led_off": true,
+ "low_battery_pct": 5
+}

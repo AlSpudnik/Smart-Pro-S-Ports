@@ -1,0 +1,29 @@
+{
+  "label": "Flash",
+  "icontop": "../_theme/ic-flash.png",
+  "icon": "",
+  "background": "../_theme/bg-flash.png",
+  "themecolor": "E8452C",
+  "launch": "launch_stretch.sh",
+  "rompath": "../../Roms/FLASH",
+  "imgpath": "../../Imgs/FLASH",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "swf",
+  "gamelist": "../../Roms/FLASH/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Ruffle (4:3 centered, A=Space R1=click)",
+      "launch": "launch.sh"
+    },
+    {
+      "name": "Ruffle (fill screen / stretch) (Default)",
+      "launch": "launch_stretch.sh"
+    },
+    {
+      "name": "Ruffle (mouse game: A=click)",
+      "launch": "launch_mouse.sh"
+    }
+  ]
+}

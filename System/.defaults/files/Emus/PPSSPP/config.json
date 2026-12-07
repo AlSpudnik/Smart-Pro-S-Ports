@@ -1,0 +1,28 @@
+{
+  "label": "PlayStation Portable",
+  "label.ch.lang": "PPSSPP",
+  "icontop": "../_theme/ic-ppsspp.png",
+  "icon": "",
+  "background": "../_theme/bg-ppsspp.png",
+  "launch": "launch_performance.sh",
+  "themecolor": "64A8BD",
+  "rompath": "../../Roms/PSP",
+  "imgpath": "../../Imgs/PSP",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "launchlist": [
+    {
+      "name": "PPSSPP 1.20.4",
+      "name.ch.lang": "PPSSPP 1.20.4 (Default)",
+      "launch": "launch.sh"
+    },
+    {
+      "name": "PPSSPP 1.20.4 High Performance (Default)",
+      "name.ch.lang": "PPSSPP 1.20.4 High Performance",
+      "launch": "launch_performance.sh"
+    }
+  ],
+  "extlist": "chd|cso|iso|pbp|elf|prx",
+  "gamelist": "../../Roms/PSP/gamelist.xml"
+}

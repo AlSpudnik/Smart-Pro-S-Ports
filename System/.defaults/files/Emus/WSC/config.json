@@ -1,0 +1,21 @@
+{
+  "label": "WonderSwan Color",
+  "icontop": "../_theme/ic-wsc.png",
+  "icon": "",
+  "background": "../_theme/bg-wsc.png",
+  "themecolor": "3C4593",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/WS",
+  "imgpath": "../../Imgs/WS",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|ws|wsc|zip|pc2|pcv2",
+  "gamelist": "../../Roms/WS/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Mednafen Wswan (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

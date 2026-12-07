@@ -1,0 +1,21 @@
+{
+  "label": "Pokemon Mini",
+  "icontop": "../_theme/ic-pokemini.png",
+  "icon": "../_theme/ic-pokemini.png",
+  "background": "../_theme/bg-pokemini.png",
+  "themecolor": "AACC47",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/POKEMINI",
+  "imgpath": "../../Imgs/POKEMINI",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|min|zip",
+  "gamelist": "../../Roms/POKEMINI/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Pokemini (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "Nintendo Wii",
+  "icontop": "../_theme/ic-wii.png",
+  "icon": "",
+  "background": "../_theme/bg-wii.png",
+  "themecolor": "40B0E0",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/WII",
+  "imgpath": "../../Imgs/WII",
+  "useswap": 1,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "iso|wbfs|rvz|gcz|ciso|wia|wad|dol|elf",
+  "gamelist": "../../Roms/WII/gamelist.xml"
+}

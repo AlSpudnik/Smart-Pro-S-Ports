@@ -1,0 +1,14 @@
+{
+    "type":"toggle",
+    "package":"com.trimui.osd.toggle.wifialive",
+    "label":"Wi-Fi Alive",
+    "label.ch.lang":"息屏不断网",
+    "gridwidth":1,
+    "gridheight":1,
+    "icon0":"icon-wifi-alive-off.png",
+    "icon1":"icon-wifi-alive-on.png",
+    "launch":"set.sh",
+    "update":"update.sh",
+    "status":"/tmp/trimui_osd/toggle_wifialive/status",
+    "description":"Keep the network alive while the screen is off (SSH/SFTP and background downloads stay connected; no auto-suspend). Off = stock standby behavior."
+}

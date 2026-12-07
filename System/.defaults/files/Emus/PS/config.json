@@ -1,0 +1,29 @@
+{
+  "label": "PlayStation",
+  "icontop": "../_theme/ic-ps.png",
+  "icon": "",
+  "background": "../_theme/bg-ps.png",
+  "themecolor": "00FF00",
+  "launch": "launch_pcsx_standalone.sh",
+  "launchlist": [
+    {
+      "name": "RetroArch PCSX-ReARMed",
+      "launch": "launch.sh"
+    },
+    {
+      "name": "PCSX-ReARMed r26-104 standalone (Default)",
+      "launch": "launch_pcsx_standalone.sh"
+    },
+    {
+      "name": "SwanStation (DuckStation fork)",
+      "launch": "launch_swanstation.sh"
+    }
+  ],
+  "rompath": "../../Roms/PS",
+  "imgpath": "../../Imgs/PS",
+  "useswap": 1,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "bin|cbn|chd|cue|img|m3u|mdf|pbp|toc|ccd|iso|exe",
+  "gamelist": "../../Roms/PS/gamelist.xml"
+}

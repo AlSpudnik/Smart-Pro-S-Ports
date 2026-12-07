@@ -1,0 +1,21 @@
+{
+  "label": "Videopac",
+  "icontop": "../_theme/ic-videopac.png",
+  "icon": "../_theme/ic-videopac.png",
+  "background": "../_theme/bg-videopac.png",
+  "themecolor": "DCB361",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/VIDEOPAC",
+  "imgpath": "../../Imgs/VIDEOPAC",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|bin|zip",
+  "gamelist": "../../Roms/VIDEOPAC/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "O2Em (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

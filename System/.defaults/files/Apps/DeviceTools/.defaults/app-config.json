@@ -1,0 +1,8 @@
+{
+  "label": "Device Tools",
+  "icon": "/mnt/SDCARD/Apps/DeviceTools/icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "UDISK swap controls and desktop junk cleanup",
+  "icontop": ""
+}

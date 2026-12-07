@@ -1,0 +1,4 @@
+Adapted from spruceUI/spruceOS v4.5.4
+https://github.com/spruceUI/spruceOS/blob/v4.5.4/spruce/smartpros/src/drm_noprobe.c
+See spruceOS-LICENSE.
+TG5050 adaptation: fixed-panel lifetime cache, device isolation, concurrent probe serialization, allocation checks and optional temporary test counters. Normal logging is disabled.

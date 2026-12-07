@@ -1,0 +1,25 @@
+{
+  "label": "PolyGame Master",
+  "icontop": "../_theme/ic-pgm.png",
+  "icon": "",
+  "background": "../_theme/bg-pgm.png",
+  "themecolor": "FAF792",
+  "launch": "launch_fbneo.sh",
+  "rompath": "../../Roms/PGM",
+  "imgpath": "../../Imgs/FBNEO",
+  "useswap": 1,
+  "shortname": 1,
+  "hidebios": 1,
+  "extlist": "7z|zip",
+  "launchlist": [
+    {
+      "name": "FBA2012 Auto",
+      "launch": "launch.sh"
+    },
+    {
+      "name": "FBNEO (Default)",
+      "launch": "launch_fbneo.sh"
+    }
+  ],
+  "gamelist": "../../Roms/PGM/gamelist.xml"
+}

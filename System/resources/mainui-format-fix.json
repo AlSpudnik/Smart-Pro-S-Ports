@@ -1,0 +1,52 @@
+{
+  "original_sha256": "2771c6a08901323693d22402e641d19542d3f878dbab56822f86270921d5f7e2",
+  "patched_sha256": "f3de7980e93ac3f2a4eaab08d571f1442234c4820a92f6ce237f4f2b7ef3dded",
+  "known_patched_sha256": [
+    "5a31539c89fb9a88be85142d4b1848d627516287dffcee9b5c6be2b7c59b07e0"
+  ],
+  "_note": "known_patched_sha256 lists stock-firmware builds verified to already carry all fix bytes (2026-11-05 firmware); the script also verifies fix bytes directly, so this list is a fast path only",
+  "patches": [
+    {
+      "offset": 2017380,
+      "before": "7712fb97",
+      "after": "00008052",
+      "reason": "Accept declared XML game entries without the obsolete hard-coded ROM extension whitelist"
+    },
+    {
+      "offset": 2035876,
+      "before": "e0e2ff54",
+      "after": "1f2003d5",
+      "reason": "Permit configured gzip images in directory scans"
+    },
+    {
+      "offset": 2017388,
+      "before": "230700f07cc0389196830391820080d2",
+      "after": "e0bb40f91f000039ffbf00f980000014",
+      "reason": "Missing image: clear reused artwork string and continue with this game"
+    },
+    {
+      "offset": 2017772,
+      "before": "a4feff17",
+      "after": "a0ffff17",
+      "reason": "Missing image is optional, not an end-of-list condition"
+    },
+    {
+      "offset": 2017932,
+      "before": "e00000b4",
+      "after": "1f2003d5",
+      "reason": "Allow a valid game to have an empty artwork path"
+    },
+    {
+      "offset": 2017580,
+      "before": "d4feff17",
+      "after": "5f000014",
+      "reason": "Skip a nameless XML record and continue importing later records"
+    },
+    {
+      "offset": 2017212,
+      "before": "30ffff17",
+      "after": "bb000014",
+      "reason": "Skip a pathless XML record and continue importing later records"
+    }
+  ]
+}

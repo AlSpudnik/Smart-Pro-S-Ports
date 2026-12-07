@@ -1,0 +1,21 @@
+{
+  "label": "Neo Geo Pocket",
+  "icontop": "../_theme/ic-ngp.png",
+  "icon": "",
+  "background": "../_theme/bg-ngp.png",
+  "themecolor": "FFFFFF",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/NGP",
+  "imgpath": "../../Imgs/NGP",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|ngc|ngp|zip|ngpc|npc",
+  "gamelist": "../../Roms/NGP/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Race (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "label": "MAME Plus!",
+  "icontop": "../_theme/ic-mame2003plus.png",
+  "icon": "",
+  "background": "../_theme/bg-mame2003plus.png",
+  "themecolor": "00CCFF",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/MAME2003PLUS",
+  "imgpath": "../../Imgs/MAME2003PLUS",
+  "useswap": 1,
+  "shortname": 1,
+  "hidebios": 1,
+  "extlist": "zip",
+  "gamelist": "../../Roms/MAME2003PLUS/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "MAME 2003-Plus (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

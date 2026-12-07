@@ -1,0 +1,21 @@
+{
+  "label": "Atari ST",
+  "icontop": "../_theme/ic-atarist.png",
+  "icon": "../_theme/ic-atarist.png",
+  "background": "../_theme/bg-atarist.png",
+  "themecolor": "B5C7EA",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/ATARIST",
+  "imgpath": "../../Imgs/ATARIST",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|dim|gem|ide|ipf|m3u|msa|st|stx|vhd|zip",
+  "gamelist": "../../Roms/ATARIST/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Hatari (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

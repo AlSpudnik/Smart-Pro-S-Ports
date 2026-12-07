@@ -1,0 +1,29 @@
+{
+  "label": "Sega Genesis",
+  "icontop": "../_theme/ic-md.png",
+  "icon": "",
+  "background": "../_theme/bg-md.png",
+  "themecolor": "0088CF",
+  "launch": "launch_genplus.sh",
+  "rompath": "../../Roms/MD",
+  "imgpath": "../../Imgs/MD",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|32x|bin|gen|md|smd|zip|mdx|68k|sgd|bms",
+  "launchlist": [
+    {
+      "name": "GenesisPlusGX (Default)",
+      "launch": "launch_genplus.sh"
+    },
+    {
+      "name": "PicoDrive",
+      "launch": "launch_picodrive.sh"
+    },
+    {
+      "name": "GenesisPlusGX Wide",
+      "launch": "launch_genplus_wide.sh"
+    }
+  ],
+  "gamelist": "../../Roms/MD/gamelist.xml"
+}

@@ -1,0 +1,33 @@
+{
+  "label": "Nintendo SNES",
+  "icontop": "../_theme/ic-sfc.png",
+  "icon": "",
+  "background": "../_theme/bg-sfc.png",
+  "themecolor": "FF0000",
+  "launch": "launch_snes9x.sh",
+  "rompath": "../../Roms/SFC",
+  "imgpath": "../../Imgs/SFC",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|bsx|dx2|fig|gd3|gd7|sfc|smc|swc|zip|bs|st",
+  "launchlist": [
+    {
+      "name": "Snes9x 1.63 (Default)",
+      "launch": "launch_snes9x.sh"
+    },
+    {
+      "name": "Snes9x2005",
+      "launch": "launch_snes9x2005.sh"
+    },
+    {
+      "name": "Snes9x2005 Plus",
+      "launch": "launch_snes9x2005_plus.sh"
+    },
+    {
+      "name": "Snes9x2010",
+      "launch": "launch_snes9x2010.sh"
+    }
+  ],
+  "gamelist": "../../Roms/SFC/gamelist.xml"
+}

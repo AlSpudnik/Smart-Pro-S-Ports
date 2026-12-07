@@ -1,0 +1,15 @@
+{
+  "label": "PlayStation 2",
+  "icontop": "../_theme/ic-ps2.png",
+  "icon": "",
+  "background": "../_theme/bg-ps2.png",
+  "themecolor": "00FF00",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/PS2",
+  "imgpath": "../../Imgs/PS2",
+  "useswap": 1,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "iso|chd|cso|gz|bin|img|mdf|nrg|dump|zso",
+  "gamelist": "../../Roms/PS2/gamelist.xml"
+}

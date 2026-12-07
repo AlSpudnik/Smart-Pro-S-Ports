@@ -1,0 +1,21 @@
+{
+  "label": "Vectrex",
+  "icontop": "../_theme/ic-vectrex.png",
+  "icon": "../_theme/ic-vectrex.png",
+  "background": "../_theme/bg-vectrex.png",
+  "themecolor": "79CDFF",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/VECTREX",
+  "imgpath": "../../Imgs/VECTREX",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|bin|vec|zip",
+  "gamelist": "../../Roms/VECTREX/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Vecx (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

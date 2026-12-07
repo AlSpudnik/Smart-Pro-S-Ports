@@ -1,0 +1,27 @@
+{
+  "label": "Sega Saturn",
+  "icontop": "../_theme/ic-saturn.png",
+  "icon": "",
+  "background": "../_theme/bg-saturn.png",
+  "themecolor": "E4007F",
+  "launch": "launch_yabasanshiro_standalone.sh",
+  "rompath": "../../Roms/SS",
+  "imgpath": "../../Imgs/SS",
+  "useswap": 1,
+  "shortname": 0,
+  "hidebios": 1,
+  "launchlist": [
+    {
+      "name": "YabaSanshiro SA (Default)",
+      "name.ch.lang": "YabaSanshiro独立版 (Default)",
+      "launch": "launch_yabasanshiro_standalone.sh"
+    },
+    {
+      "name": "YabaSanshiro Libretro",
+      "name.ch.lang": "YabaSanshiro全能模拟器(RA)",
+      "launch": "launch.sh"
+    }
+  ],
+  "extlist": "7z|bin|chd|cue|iso|m3u|zip|ccd|mds",
+  "gamelist": "../../Roms/SS/gamelist.xml"
+}

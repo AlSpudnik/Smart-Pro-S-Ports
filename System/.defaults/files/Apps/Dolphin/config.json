@@ -1,0 +1,7 @@
+{
+  "label": "Dolphin",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "GameCube core, graphics, audio and controller settings"
+}

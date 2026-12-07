@@ -1,0 +1,6 @@
+TG5050 modules from spruceUI/spruceOS v4.5.4:
+https://github.com/spruceUI/spruceOS/tree/v4.5.4/spruce/smartpros/modules
+Built for: 5.15.147 SMP preempt mod_unload aarch64
+SHA-256 and dependencies are recorded in 5.15.147/manifest.json.
+See ../sources/spruceOS-LICENSE and the GPL-2.0 Linux kernel licence.
+No forced module loading is used. Other kernel versions are left unchanged.

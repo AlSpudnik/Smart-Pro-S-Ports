@@ -1,0 +1,21 @@
+{
+  "label": "Amstrad CPC",
+  "icontop": "../_theme/ic-cpc.png",
+  "icon": "../_theme/ic-cpc.png",
+  "background": "../_theme/bg-cpc.png",
+  "themecolor": "3498DB",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/CPC",
+  "imgpath": "../../Imgs/CPC",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|cdt|cpr|dsk|m3u|sna|tap|voc|zip",
+  "gamelist": "../../Roms/CPC/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Cap32 (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

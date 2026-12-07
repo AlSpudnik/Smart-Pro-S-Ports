@@ -1,0 +1,7 @@
+{
+  "label": "Emu Settings",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "Settings for every core and emulator, per console and per game"
+}

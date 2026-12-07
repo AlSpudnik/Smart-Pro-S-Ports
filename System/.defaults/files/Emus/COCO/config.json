@@ -1,0 +1,21 @@
+{
+  "label": "Tandy CoCo",
+  "icontop": "../_theme/ic-coco.png",
+  "icon": "../_theme/ic-coco.png",
+  "background": "../_theme/bg-coco.png",
+  "themecolor": "64A8BD",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/COCO",
+  "imgpath": "../../Imgs/COCO",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|arj|asc|bas|bin|bz2|c10|cab|cas|ccc|dmk|dsk|gz|hex|jvc|k7|lha|lzh|lzma|os9|rar|rom|sna|tar|tbz2|tgz|txz|vdk|wav|xz|z|zip",
+  "gamelist": "../../Roms/COCO/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Tandy CoCo (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

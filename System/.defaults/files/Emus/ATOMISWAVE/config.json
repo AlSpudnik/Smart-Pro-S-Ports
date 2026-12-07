@@ -1,0 +1,33 @@
+{
+  "label": "Atomiswave",
+  "icontop": "../_theme/ic-atomiswave.png",
+  "icon": "../_theme/ic-atomiswave.png",
+  "background": "../_theme/bg-atomiswave.png",
+  "themecolor": "F86460",
+  "launch": "launch_flycast2.7.sh",
+  "rompath": "../../Roms/ATOMISWAVE",
+  "imgpath": "../../Imgs/ATOMISWAVE",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|bin|chd|dat|lst|zip",
+  "gamelist": "../../Roms/ATOMISWAVE/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Flycast 2.7 SA (Default)",
+      "launch": "launch_flycast2.7.sh"
+    },
+    {
+      "name": "Flycast RetroArch Vulkan",
+      "launch": "launch.sh"
+    },
+    {
+      "name": "Flycast 2.7 OpenGL ES",
+      "launch": "launch_gles.sh"
+    },
+    {
+      "name": "Flycast 2.5 SA",
+      "launch": "launch_flycast2.5.sh"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "label": "ARMSX2 (PS2)",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "PlayStation 2 emulator: game library, settings, and BIOS boot."
+}

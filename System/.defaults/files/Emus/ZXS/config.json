@@ -1,0 +1,21 @@
+{
+  "label": "ZX Spectrum",
+  "icontop": "../_theme/ic-zxs.png",
+  "icon": "../_theme/ic-zxs.png",
+  "background": "../_theme/bg-zxs.png",
+  "themecolor": "EC678D",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/ZXS",
+  "imgpath": "../../Imgs/ZXS",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|dsk|rzx|scl|sna|szx|tap|trd|tzx|z80|zip|dck",
+  "gamelist": "../../Roms/ZXS/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Fuse (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

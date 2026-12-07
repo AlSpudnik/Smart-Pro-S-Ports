@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "size_mb": 512,
+  "priority": 100,
+  "swappiness": 10,
+  "compressor": "lzo-rle"
+}

@@ -1,0 +1,15 @@
+{
+  "label": "Nintendo GameCube",
+  "icontop": "../_theme/ic-gc.png",
+  "icon": "",
+  "background": "../_theme/bg-gc.png",
+  "themecolor": "8060E0",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/GC",
+  "imgpath": "../../Imgs/GC",
+  "useswap": 1,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "iso|gcm|rvz|gcz|ciso|wia|dol|elf",
+  "gamelist": "../../Roms/GC/gamelist.xml"
+}

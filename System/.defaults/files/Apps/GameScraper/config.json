@@ -1,0 +1,7 @@
+{
+  "label": "Game Scraper",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "ScreenScraper metadata, artwork and game name updates"
+}

@@ -1,0 +1,25 @@
+{
+  "label": "3DO",
+  "icontop": "../_theme/ic-3do.png",
+  "icon": "../_theme/ic-3do.png",
+  "background": "../_theme/bg-3do.png",
+  "themecolor": "EAC653",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/THREEDO",
+  "imgpath": "../../Imgs/THREEDO",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|bin|chd|cue|iso|zip",
+  "gamelist": "../../Roms/THREEDO/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Opera (Vulkan, Default)",
+      "launch": "launch.sh"
+    },
+    {
+      "name": "Opera (OpenGL)",
+      "launch": "launch_gl.sh"
+    }
+  ]
+}

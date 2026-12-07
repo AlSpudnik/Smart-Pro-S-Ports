@@ -1,0 +1,15 @@
+{
+  "label": "Xbox",
+  "icon": "../_theme/ic-xbox.png",
+  "icontop": "../_theme/ic-xbox.png",
+  "background": "../_theme/bg-xbox.png",
+  "themecolor": "14B214",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/XBOX",
+  "imgpath": "../../Imgs/XBOX",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "iso|xiso|sqfs",
+  "gamelist": "../../Roms/XBOX/gamelist.xml"
+}

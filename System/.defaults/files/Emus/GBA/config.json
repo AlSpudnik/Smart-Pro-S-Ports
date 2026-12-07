@@ -1,0 +1,25 @@
+{
+  "label": "Game Boy Advance",
+  "icontop": "../_theme/ic-gba.png",
+  "icon": "",
+  "background": "../_theme/bg-gba.png",
+  "themecolor": "FF00FF",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/GBA",
+  "imgpath": "../../Imgs/GBA",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|agb|gba|gbz|zip|mb|e+|bin",
+  "launchlist": [
+    {
+      "name": "mGBA (Default)",
+      "launch": "launch.sh"
+    },
+    {
+      "name": "gPSP",
+      "launch": "launch_gpsp.sh"
+    }
+  ],
+  "gamelist": "../../Roms/GBA/gamelist.xml"
+}

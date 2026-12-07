@@ -1,0 +1,21 @@
+{
+  "label": "TIC-80",
+  "icontop": "../_theme/ic-tic80.png",
+  "icon": "../_theme/ic-tic80.png",
+  "background": "../_theme/bg-tic80.png",
+  "themecolor": "FE79B0",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/TIC80",
+  "imgpath": "../../Imgs/TIC80",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "7z|tic|zip",
+  "gamelist": "../../Roms/TIC80/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Tic80 (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

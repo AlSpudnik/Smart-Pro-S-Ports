@@ -1,0 +1,21 @@
+{
+  "label": "Sega CD",
+  "icontop": "../_theme/ic-segacd.png",
+  "icon": "../_theme/ic-segacd.png",
+  "background": "../_theme/bg-segacd.png",
+  "themecolor": "3498DB",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/SEGACD",
+  "imgpath": "../../Imgs/SEGACD",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "chd|cue|iso|m3u",
+  "gamelist": "../../Roms/SEGACD/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "Genesis Plus GX (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

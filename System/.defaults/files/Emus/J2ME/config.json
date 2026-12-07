@@ -1,0 +1,21 @@
+{
+  "label": "J2ME",
+  "icontop": "../_theme/ic-j2me.png",
+  "icon": "",
+  "background": "../_theme/bg-j2me.png",
+  "themecolor": "E76F00",
+  "launch": "launch.sh",
+  "rompath": "../../Roms/J2ME",
+  "imgpath": "../../Imgs/J2ME",
+  "useswap": 0,
+  "shortname": 0,
+  "hidebios": 1,
+  "extlist": "jar|kjx",
+  "gamelist": "../../Roms/J2ME/gamelist.xml",
+  "launchlist": [
+    {
+      "name": "FreeJ2ME-Plus (Default)",
+      "launch": "launch.sh"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "label": "Game Finder",
+  "icon": "/mnt/SDCARD/Apps/GameFinder/icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "Search, verify, download and scrape games",
+  "icontop": ""
+}

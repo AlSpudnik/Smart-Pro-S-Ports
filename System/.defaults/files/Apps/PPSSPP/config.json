@@ -1,0 +1,7 @@
+{
+  "label": "PPSSPP",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "PPSSPP 1.20.4 graphics, audio, controls and system settings"
+}

@@ -1,0 +1,34 @@
+{
+    "name":"GoGameGeek",
+    "font":"HYZhengYuan-95W.ttf",
+    "fontascii":"seven.ttf",
+    "fontsize":{
+        "nav_font1":32,
+        "nav_font2":22,
+        "content_font1":36,
+        "content_font2":24,
+        "content_font3":48,
+        "content_font4":72,
+        "content_font5":40,
+        "content_font6":28,
+        "stat_font1":24,
+        "menu_font1":36,
+        "popup_font1":44,
+        "popup_font2":36,
+        "popup_font3":36
+    },
+    "fontcolor":{
+        "title":"#F0F0F0",
+        "shadow":"#000000",
+        "statbar":"#F0F0F0",
+        "list":"#F0F0F0",
+        "listsel":"#1F89A1",
+        "iconlist":"#F0F0F0",
+        "iconlistsel":"#F0F0F0",
+        "notify":"#000000",
+        "popup":"#F0F0F0",
+        "popupsel":"#1F89A1",
+        "stat_color1":"#FFFFFFFF",
+        "stat_color2":"#FF1F89A1"
+    }
+} 

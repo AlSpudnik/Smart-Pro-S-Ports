@@ -43,12 +43,12 @@ PortMaster встановлений за замовчуванням.
   * В наданому `Apps/PortMaster` змінено логіку для SDL-портів - інвертовані кнопки A, B, X, Y в стилі Xbox виправлено на стандарт.
 * Можливість повернути на Xbox розкладку:
   * Відредагуйте відповідний рядок у `Apps/PortMaster/PortMaster/gamecontrollerdb.txt`
- 1. Зробіть резервну копію файлу `gamecontrollerdb.txt`
- 2. У текстовому редакторі з пошуком (на ПК — Notepad++, VS Code, Sublime або через grep у терміналі) шукайте рядок, що починається на `030000005e0400008e02000014010000` і містить `platform:Linux.`
- 3. У знайденому рядку з platform:Linux замініть a:b1,b:b0 на a:b0,b:b1 (і за потреби x:b3,y:b2 на x:b2,y:b3), не чіпаючи інші параметри та інші рядки файлу.
- 4. Збережіть файл у кодуванні LF і перезапустіть порт.
+1. Зробіть резервну копію файлу `gamecontrollerdb.txt`
+2. У текстовому редакторі з пошуком (на ПК — Notepad++, VS Code, Sublime або через grep у терміналі) шукайте рядок, що починається на `030000005e0400008e02000014010000` і містить `platform:Linux.`
+3. У знайденому рядку з platform:Linux замініть a:b1,b:b0 на a:b0,b:b1 (і за потреби x:b3,y:b2 на x:b2,y:b3), не чіпаючи інші параметри та інші рядки файлу.
+4. Збережіть файл у кодуванні LF і перезапустіть порт.
 
-Або скористайтесь готовими файлами `control.txt` і `gamecontrollerdb.txt` з теки `Apps/PortMaster/PortMaster/Xbox_control_backup` помістивши їх в директорію `Apps/PortMaster/PortMaster`.
+- * Або скористайтесь готовими файлами `control.txt` і `gamecontrollerdb.txt` з теки `Apps/PortMaster/PortMaster/Xbox_control_backup` помістивши їх в директорію `Apps/PortMaster/PortMaster`.
 
 * **Бонус:**
   * Додані виправлені `.sh` файли для запуску кількох ігор. 
